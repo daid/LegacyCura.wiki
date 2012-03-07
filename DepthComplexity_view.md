@@ -10,4 +10,15 @@ This feature is useful for a simple reason. It allows you to spot 2 kinds of err
 * Holes in the model
 * Extra faces in the model
 
-TODO: Add pictures to show feature.
+## Example
+Take this simple clip:  
+![Image](https://github.com/daid/SkeinPyPy/raw/gh-pages/Screenshot-SkeinPyPy.png)  
+It looks ok. For some reason the half of the top is dark, but other then that it looks ok.
+
+But after we slice it, it looks like this:  
+![Image](https://github.com/daid/SkeinPyPy/raw/gh-pages/Screenshot-SkeinPyPy-2.png)  
+So, what went wrong? Well. It contains an internal extra face.
+
+If we press the DC button, we instantly see something is wrong:  
+![Image](https://github.com/daid/SkeinPyPy/raw/gh-pages/Screenshot-SkeinPyPy-1.png)  
+The red square is an extra single face inside of the model. This is the problem causer, and should be removed in 3D modeling software.
