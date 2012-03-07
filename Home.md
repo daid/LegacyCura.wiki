@@ -10,6 +10,7 @@ SkeinPyPy is a project which aims to be an single software solution for 3D print
 * Parallel slicing - (Done in Beta2)
 * Transparent 3D view - (Done in Beta2)
 * GCode path preview - (Done in Beta2)
+* [[Joris]] addon - (Done in Beta2)
 
 ### Next release
 * Improved GCode path preview with topdown view - (Ready for Beta3)
@@ -30,4 +31,4 @@ Originally SkeinPyPy was just a package combining Skeinforge with PyPy and a few
 
 But it still was Skeinforge. The Skeinforge user-interface, with 260 configuration options, is a bit difficult to use. Many of the options don't apply to 3D printing. And configuration changes where not easy. Also, sharing configuration was not made easy.
 
-So, the **NewUI** project was started. With input from many people, a new, easy to use, user-interface was created. Still using Skeinforge as backend, but without showing any of the Skeinforge horrible user-interface screens. And SkeinPyPy started to evolve from a "make Skeinforge faster" to "make a all in one, easy to use, 3D printing software package"
+So, the **NewUI** project was started. With input from many people, a new, easy to use, user-interface was created. Still using Skeinforge as backend, but without showing any of the Skeinforge horrible user-interface screens. And SkeinPyPy started to evolve from a "make Skeinforge faster" to "make a all in one, easy to use, 3D printing software package". These packages are the **Beta** versions.
