@@ -7,6 +7,7 @@ The depth complexity view of SkeinPyPy views an even number of faces passed as g
 
 ## Why is this feature useful?
 This feature is useful for a simple reason. It allows you to spot 2 kinds of errors in your 3D models.
+
 * Holes in the model
 * Extra faces in the model
 
