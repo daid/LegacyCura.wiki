@@ -1,4 +1,4 @@
-Welcome to the SkeinPyPy wiki!
+![SkeinPyPy main window](https://github.com/daid/SkeinPyPy/raw/gh-pages/Screenshot-SkeinPyPy-3.png)
 # About - What is SkeinPyPy?
 SkeinPyPy is a project which aims to be an single software solution for 3D printing. While designed to be used with the Ultimaker 3D printer, it can be used with other RapRap based designs.
 
