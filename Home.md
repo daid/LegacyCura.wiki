@@ -4,22 +4,22 @@ SkeinPyPy is a project which aims to be an single software solution for 3D print
 
 # Status - How is SkeinPyPy progressing.
 ### Current release
-* Faster slicing (Done in Alpha1)
-* Easy to use UI (Done in Beta2)
-* 3D model preview (Done in Beta2)
-* Parallel slicing (Done in Beta2)
-* Transparent 3D view (Done in Beta2)
-* GCode path preview (Done in Beta2)
+* Faster slicing - (Done in Alpha1)
+* Easy to use UI - (Done in Beta2)
+* 3D model preview - (Done in Beta2)
+* Parallel slicing - (Done in Beta2)
+* Transparent 3D view - (Done in Beta2)
+* GCode path preview - (Done in Beta2)
 
 ### Next release
-* Improved GCode path preview with topdown view (Ready for Beta3)
-* [DepthComplexity view][DepthComplexity_view] (Ready for Beta3)
-* Pure Python firmware update (Ready for Beta3)
-* First run configuration wizard (Work in progress for Beta3)
-* Rotate/Flip 3D model for printing (Planned for Beta3)
+* Improved GCode path preview with topdown view - (Ready for Beta3)
+* [DepthComplexity view][DepthComplexity_view] - (Ready for Beta3)
+* Pure Python firmware update - (Ready for Beta3)
+* First run configuration wizard - (Work in progress for Beta3)
+* Rotate/Flip 3D model for printing - (Planned for Beta3)
 
 ### Future
-* Printing from within SkeinPyPy (Planned for future)
+* Printing from within SkeinPyPy - (Planned for future)
 
 # History
 The name SkeinPyPy comes from the software package [Skeinforge](http://skeinforge.com/) in combination with [PyPy](http://pypy.org/). Skeinforge is a "slicer" which turns a 3D model into machine instructions. However, Skeinforge is quite slow and can take well over a hour to slice complex models.
