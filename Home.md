@@ -14,7 +14,7 @@ SkeinPyPy is a project which aims to be an single software solution for 3D print
 
 ### Next release
 * Improved GCode path preview with topdown view - (Ready for Beta3)
-* [[DepthComplexity_view]] - (Ready for Beta3)
+* [[X-Ray-vision]] - (Ready for Beta3)
 * Pure Python firmware update - (Ready for Beta3)
 * Rotate/Flip 3D model for printing - (Ready for Beta3)
 * First run configuration wizard - (Work in progress for Beta3)
