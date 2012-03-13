@@ -25,6 +25,9 @@ SkeinPyPy is a project which aims to be an single software solution for 3D print
 * Improving the 3D preview so you can switch between model/GCode and even see model and GCode at the same time
 * Improve performance of 3D preview of GCode (faster layer switching)
 * Printing from within SkeinPyPy
+* Add stock profiles for Ultimaker
+* Add support for Printrbot
+* "Simplicity" mode, just select a profile, a model, and hit "print". So "Everyone Can Print"
 * Support for using Slic3r as slicing backend (if Slic3r gets "comb")
 
 # History
