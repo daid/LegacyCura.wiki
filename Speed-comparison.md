@@ -30,7 +30,7 @@ I've put Slic3r 0.7.1 against SkeinPyPy and Skeinforge. All with the same settin
 
 These files are from thingiverse. The number before the filename is the thingID. Now how does this compare, and what does this tell us?
 
-Changing the times into speedup compared to SkeinPyPy:
+Changing the times into runtime compared to SkeinPyPy:
 
     18218/OwlReDo1_fixed_sc.stl    | 0.66 | 1.00 | 5.02
     2577/10.stl                    | 0.18 | 1.00 | 4.84
