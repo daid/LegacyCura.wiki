@@ -4,7 +4,7 @@ SkeinPyPy is a project which aims to be an single software solution for 3D print
 
 # Status - How is SkeinPyPy progressing.
 ### Current release
-* Faster slicing with PyPy - (Done in Alpha1)
+* [[Faster slicing with PyPy|Speed comparison]] - (Done in Alpha1)
 * Easy to use UI based on wxWidgets - (Done in Beta2)
 * 3D model preview with OpenGL - (Done in Beta2)
 * Parallel slicing - (Done in Beta2)
