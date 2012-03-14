@@ -15,7 +15,8 @@ I've put Slic3r 0.7.1 against SkeinPyPy and Skeinforge. All with the same settin
     | 2577/2.stl                   |  1:46 |   10:36 |    48:45 |
     | 2577/3.stl                   |  2:31 |   17:46 |  1:15:06 |
     | 2577/4.stl                   |  2:37 |   14:55 |  1:15:58 |
-    | 2577/5.stl                   |  1:18 |   10:35 |    41:45 |
+    | 2577/6.stl                   |  0:43 |    3:45 |    15:37 |
+    | 2577/7.stl                   |  2:12 |   19:42 |  1:21:52 |
 
 These files are from thingiverse. The number before the filename is the thingID. Now how does this compare, and what does this tell us?
 Changing the times into speedup percentages:
@@ -32,6 +33,7 @@ Changing the times into speedup percentages:
     2577/4.stl                     | 570% | 509% |2903% |
     2577/5.stl                     | 814% | 394% |3211% |
     2577/6.stl                     | 523% | 416% |2179% |
+    2577/7.stl                     | 895% | 415% |3721% |
 
 The 3 columns are: Slic3r compared to SkeinPyPy. SkeinPyPy compared to Skeinforge. And Slic3r compared to Skeinforge.
 
