@@ -26,6 +26,9 @@ SkeinPyPy is a project which aims to be an single software solution for 3D print
 * "Simplicity" mode, just select a profile, a model, and hit "print". So "Everyone Can Print"
 * Support for using Slic3r as slicing backend (if Slic3r gets "comb")
 
+# Running the development version
+See: [[Installing development version]]
+
 # History
 The name SkeinPyPy comes from the software package [Skeinforge](http://skeinforge.com/) in combination with [PyPy](http://pypy.org/). Skeinforge is a "slicer" which turns a 3D model into machine instructions. However, Skeinforge is quite slow and can take well over a hour to slice complex models.
 
