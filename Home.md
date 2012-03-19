@@ -17,8 +17,13 @@ SkeinPyPy is a project which aims to be an single software solution for 3D print
 * Rotate/Flip 3D model for printing - (Done in Beta3)
 * First run configuration wizard - (Done in Beta3)
 
-### Future
+### Next version
 * Improving the 3D preview so you can switch between model/GCode and even see model and GCode at the same time
+* Raft settings and raft enable/disable (For SF users, no, this won't effect support)
+* Cool minimal feedrate (so cool never makes your print crawl)
+* Show errors from slicing in 3D model (identify faulty edges)
+
+### Future
 * Improve performance of 3D preview of GCode (faster layer switching)
 * Printing from within SkeinPyPy
 * Add stock profiles for Ultimaker
