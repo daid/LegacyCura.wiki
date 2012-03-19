@@ -4,6 +4,7 @@ There are people that rather run the latest development snapshot because it offe
 
 # Running development without installing git
 But if you want to run the development version, follow the following steps:
+
 * Download the latest stable release from: [downloads page](https://github.com/daid/SkeinPyPy/downloads)
 * Download the full github repository from: [github zip download](https://github.com/daid/SkeinPyPy/zipball/master)
 * Extract the stable release zip
