@@ -5,7 +5,7 @@ SkeinPyPy is a project which aims to be an single software solution for 3D print
 # Status - How is SkeinPyPy progressing.
 ### Current release
 * [[Faster slicing with PyPy|Speed comparison]] - (Done in Alpha1)
-* Easy to use UI based on wxWidgets - (Done in Beta2)
+* [[Easy to use|Ease of use and the math behind SkeinPyPy]] UI based on wxWidgets - (Done in Beta2)
 * 3D model preview with OpenGL - (Done in Beta2)
 * Parallel slicing - (Done in Beta2)
 * Transparent 3D view - (Done in Beta2)
@@ -16,10 +16,6 @@ SkeinPyPy is a project which aims to be an single software solution for 3D print
 * Pure Python firmware update - (Done in Beta3)
 * Rotate/Flip 3D model for printing - (Done in Beta3)
 * First run configuration wizard - (Done in Beta3)
-
-### Work in progress
-* Fixing the Beta3 bugs (For Beta4)
-* Add extra support configuration options to advanced config (Maybe Beta4)
 
 ### Future
 * Improving the 3D preview so you can switch between model/GCode and even see model and GCode at the same time
