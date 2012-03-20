@@ -19,9 +19,10 @@ SkeinPyPy is a project which aims to be an single software solution for 3D print
 
 ### Next version
 * Improving the 3D preview so you can switch between model/GCode and even see model and GCode at the same time
-* Raft settings and raft enable/disable (For SF users, no, this won't effect support)
+* Raft settings and raft enable/disable (For SF users, no, this won't effect support like in SF)
 * Cool minimal feedrate (so cool never makes your print crawl)
 * Show errors from slicing in 3D model (identify faulty edges)
+* Nozzle size moved to preferences
 
 ### Future
 * Improve performance of 3D preview of GCode (faster layer switching)
