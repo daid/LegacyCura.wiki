@@ -2,6 +2,8 @@
 # About - What is SkeinPyPy?
 SkeinPyPy is a project which aims to be an single software solution for 3D printing. While designed to be used with the Ultimaker 3D printer, it can be used with other RapRap based designs.
 
+Download location: https://github.com/daid/SkeinPyPy/downloads
+
 # Status - How is SkeinPyPy progressing.
 ### Current release
 * [[Faster slicing with PyPy|Speed comparison]] - (Done in Alpha1)
