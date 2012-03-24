@@ -1,8 +1,8 @@
-SkeinPyPy has been designed to be easy to use. At first, it starts out with a configuration wizard to configure and test your machine. It also upgrades your firmware, which makes first use very easy.
+Cura has been designed to be easy to use. At first, it starts out with a configuration wizard to configure and test your machine. It also upgrades your firmware, which makes first use very easy.
 
 Next, it exposes you only to a handful of configuration options. (Compared to Skeinforge, which has 260 options). All these options contain sane and safe defaults. You should be able to start printing right away (with an Ultimaker and PLA). With every release it should be easier and quicker to go from 3D model to having the print in your hand.
 
-## Inside SkeinPyPy
+## Inside Cura
 However, some of these new options can be quite a shock to experienced users. They feel like they lost control. So here is the math and reasoning behind some of the options.
 ### Wall thickness
 Wall thickness controls the thickness of the side walls. It's that simple. If you want 1mm outside walls, you enter 1.0. If you want a really strong part, you could enter 5mm.
