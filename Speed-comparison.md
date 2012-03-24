@@ -1,8 +1,8 @@
-SkeinPyPy is faster then Skeinforge. Really. It is.
+Cura is faster then Skeinforge. Really. It is.
 
 However, Slic3r is said to be even faster. So lets test this.
 
-I've put Slic3r 0.7.1 against SkeinPyPy and Skeinforge. All with the same settings. The raw results are:
+I've put Slic3r 0.7.1 against Cura and Skeinforge. All with the same settings. The raw results are:
 
     | Filename                     |Slic3r |  Cura  |Skeinforge|
     | 18218/OwlReDo1_fixed_sc.stl  | 16:28 |  24:59 |  2:05:28 |
