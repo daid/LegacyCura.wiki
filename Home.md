@@ -9,7 +9,7 @@ Download location: https://github.com/daid/Cura/downloads
 # Status - How is Cura progressing.
 ### Current release
 * [[Faster slicing with PyPy|Speed comparison]] - (Done in Alpha1)
-* [[Easy to use|Ease of use and the math behind SkeinPyPy]] UI based on wxWidgets - (Done in Beta2)
+* [[Easy to use|Ease of use and the math behind Cura]] UI based on wxWidgets - (Done in Beta2)
 * 3D model preview with OpenGL - (Done in Beta2)
 * Parallel slicing - (Done in Beta2)
 * Transparent 3D view - (Done in Beta2)
