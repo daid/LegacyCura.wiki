@@ -1,10 +1,12 @@
-![SkeinPyPy main window](https://github.com/daid/SkeinPyPy/raw/gh-pages/Screenshot-SkeinPyPy-3.png)
-# About - What is SkeinPyPy?
-SkeinPyPy is a project which aims to be an single software solution for 3D printing. While designed to be used with the Ultimaker 3D printer, it can be used with other RapRap based designs.
+![Cura main window](https://github.com/daid/Cura/raw/gh-pages/Screenshot-SkeinPyPy-3.png)
+# About - What is Cura?
+Cura is a project which aims to be an single software solution for 3D printing. While designed to be used with the Ultimaker 3D printer, it can be used with other RapRap based designs.
 
-Download location: https://github.com/daid/SkeinPyPy/downloads
+Download location: https://github.com/daid/Cura/downloads
 
-# Status - How is SkeinPyPy progressing.
+(Cura was formally known as SkeinPyPy)
+
+# Status - How is Cura progressing.
 ### Current release
 * [[Faster slicing with PyPy|Speed comparison]] - (Done in Alpha1)
 * [[Easy to use|Ease of use and the math behind SkeinPyPy]] UI based on wxWidgets - (Done in Beta2)
@@ -28,7 +30,7 @@ Download location: https://github.com/daid/SkeinPyPy/downloads
 
 ### Future
 * Improve performance of 3D preview of GCode (faster layer switching)
-* Printing from within SkeinPyPy
+* Printing from within Cura
 * Add stock profiles for Ultimaker
 * Add support for Printrbot
 * "Simplicity" mode, just select a profile, a model, and hit "print". So "Everyone Can Print"
@@ -38,7 +40,7 @@ Download location: https://github.com/daid/SkeinPyPy/downloads
 See: [[Installing development version]]
 
 # History
-The name SkeinPyPy comes from the software package [Skeinforge](http://skeinforge.com/) in combination with [PyPy](http://pypy.org/). Skeinforge is a "slicer" which turns a 3D model into machine instructions. However, Skeinforge is quite slow and can take well over a hour to slice complex models.
+The name SkeinPyPy came from the software package [Skeinforge](http://skeinforge.com/) in combination with [PyPy](http://pypy.org/). Skeinforge is a "slicer" which turns a 3D model into machine instructions. However, Skeinforge is quite slow and can take well over a hour to slice complex models.
 
 Skeinforge is made in Python, and there is a project called [PyPy](http://pypy.org/) which is a faster Python implementation. Combining the two made "SkeinforgePyPy" which I later renamed to "SkeinPyPy".
 
@@ -48,7 +50,9 @@ But it still was Skeinforge. The Skeinforge user-interface, with 260 configurati
 
 So, the **NewUI** project was started. With input from many people, a new, easy to use, user-interface was created. Still using Skeinforge as backend, but without showing any of the Skeinforge horrible user-interface screens. And SkeinPyPy started to evolve from a "make Skeinforge faster" to "make a all in one, easy to use, 3D printing software package". These packages are the **Beta** versions.
 
-# Show your support
-The best way to support SkeinPyPy is to report [issues](https://github.com/daid/SkeinPyPy/issues) this way SkeinPyPy can become even better. Report problems, as well as ideas for new features or improvements.
+Finally, it was decided to rename the package from SkeinPyPy to Cura. Because it surpassed the "Skeinforge with PyPy" goal.
 
-People have also asked me if they can show support by donating money. You can make donations trough PayPal to the email address daid303@gmail.com (transfer money as gift), however, this is just to show your appreciation. It will not entitle you for any direct support, or will buy you features you want. SkeinPyPy is maintained as a hobby project right now.
+# Show your support
+The best way to support Cura is to report [issues](https://github.com/daid/Cura/issues) this way Cura can become even better. Report problems, as well as ideas for new features or improvements.
+
+People have also asked me if they can show support by donating money. You can make donations trough PayPal to the email address daid303@gmail.com (transfer money as gift), however, this is just to show your appreciation. It will not entitle you for any direct support, or will buy you features you want. Cura is maintained as a hobby project right now.
