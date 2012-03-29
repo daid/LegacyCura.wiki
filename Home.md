@@ -29,15 +29,14 @@ Cura is a project which aims to be an single software solution for 3D printing. 
 * Raft settings and raft enable/disable (For SF users, no, this won't effect support like in SF)
 * Cool minimal feedrate (so cool never makes your print crawl)
 * Show errors from slicing in 3D model (identify faulty edges)
-* Nozzle size moved to preferences
+* Printing from within Cura
+* Support for using Slic3r as slicing backend (experimental)
 
 ### Future
 * Improve performance of 3D preview of GCode (faster layer switching)
-* Printing from within Cura
 * Add stock profiles for Ultimaker
 * Add support for Printrbot
 * "Simplicity" mode, just select a profile, a model, and hit "print". So "Everyone Can Print"
-* Support for using Slic3r as slicing backend (if Slic3r gets "comb")
 
 # Running the development version
 See: [[Installing development version]]
