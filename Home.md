@@ -31,12 +31,12 @@ Cura is a project which aims to be an single software solution for 3D printing. 
 * Show errors from slicing in 3D model (identify faulty edges)
 * Printing from within Cura
 * Support for using Slic3r as slicing backend (experimental)
+* Simple mode, just select a profile, a material type, a model, and hit "print". So "Everyone Can Print (TM)"
 
 ### Future
 * Improve performance of 3D preview of GCode (faster layer switching)
 * Add stock profiles for Ultimaker
 * Add support for Printrbot
-* "Simplicity" mode, just select a profile, a model, and hit "print". So "Everyone Can Print"
 
 # Running the development version
 See: [[Installing development version]]
