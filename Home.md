@@ -3,6 +3,8 @@
 Cura is a project which aims to be an single software solution for 3D printing. While it is developed to be used with the Ultimaker 3D printer, it can be used with other RapRap based designs.
 
 ## Download
+#### Cura-RC1
+[Win32](https://github.com/downloads/daid/Cura/Cura_RC1.exe)  
 #### SkeinPyPy-Beta4
 [Win32](https://github.com/downloads/daid/Cura/win32-SkeinPyPy-NewUI-Beta4.zip)  
 [Linux] (https://github.com/downloads/daid/Cura/linux-SkeinPyPy-NewUI-Beta4.tar.gz)  
@@ -10,7 +12,7 @@ Cura is a project which aims to be an single software solution for 3D printing. 
 (Cura was formally known as SkeinPyPy)
 
 # Status - How is Cura progressing.
-### Current release
+### Current release (Beta4)
 * [[Faster slicing with PyPy|Speed comparison]] - (Done in Alpha1)
 * [[Easy to use|Ease of use and the math behind Cura]] UI based on wxWidgets - (Done in Beta2)
 * 3D model preview with OpenGL - (Done in Beta2)
@@ -24,7 +26,7 @@ Cura is a project which aims to be an single software solution for 3D printing. 
 * Rotate/Flip 3D model for printing - (Done in Beta3)
 * First run configuration wizard - (Done in Beta3)
 
-### Next version
+### Next version (RC1)
 * Improving the 3D preview so you can switch between model/GCode and even see model and GCode at the same time
 * Raft settings and raft enable/disable (For SF users, no, this won't effect support like in SF)
 * Cool minimal feedrate (so cool never makes your print crawl)
@@ -35,8 +37,8 @@ Cura is a project which aims to be an single software solution for 3D printing. 
 
 ### Future
 * Improve performance of 3D preview of GCode (faster layer switching)
-* Add stock profiles for Ultimaker
-* Add support for Printrbot
+* Advanced project planner (details will follow)
+* Add support for [PrintrBot](http://printrbot.com/)
 
 # Running the development version
 See: [[Installing development version]]
