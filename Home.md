@@ -4,7 +4,7 @@ Cura is a project which aims to be an single software solution for 3D printing. 
 
 ## Download
 #### Cura-RC1
-[Win32](https://github.com/downloads/daid/Cura/Cura_RC1.exe)  
+[Win32](https://github.com/downloads/daid/Cura/Cura_RC1.exe) (Warning: Cura print interface is not as stable as PrintRun)  
 #### SkeinPyPy-Beta4
 [Win32](https://github.com/downloads/daid/Cura/win32-SkeinPyPy-NewUI-Beta4.zip)  
 [Linux] (https://github.com/downloads/daid/Cura/linux-SkeinPyPy-NewUI-Beta4.tar.gz)  
@@ -34,13 +34,14 @@ Cura is a project which aims to be an single software solution for 3D printing. 
 * Printing from within Cura
 * Support for using Slic3r as slicing backend (experimental)
 * Simple mode, just select a profile, a material type, a model, and hit "print". So "Everyone Can Print (TM)"
-
-### Future
 * Skin option
 * Thicker bottom layer option
+
+### Future
 * Improve performance of 3D preview of GCode (faster layer switching)
 * Advanced project planner (details will follow)
 * Add support for [PrintrBot](http://printrbot.com/)
+* Open in exporer button
 
 # Running the development version
 See: [[Installing development version]]
