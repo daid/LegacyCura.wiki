@@ -34,6 +34,7 @@ Cura is a project which aims to be an single software solution for 3D printing. 
 * Printing from within Cura
 * Support for using Slic3r as slicing backend (experimental)
 * Simple mode, just select a profile, a material type, a model, and hit "print". So "Everyone Can Print (TM)"
+### Ready in development version
 * Skin option
 * Thicker bottom layer option
 
