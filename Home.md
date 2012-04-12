@@ -38,6 +38,11 @@ Cura is a project which aims to be an single software solution for 3D printing. 
 ### Ready in development version
 * Skin option
 * Thicker bottom layer option
+* Improved retraction (only retract when comb couldn't avoid holes)
+* More rotate options (swap XZ, YZ)
+* Various MacOS fixes (Thanks to PyroMani)
+* Option to save the used profile when slicing, so you know which settings where used with the slice
+* More statistics about print when using the Cura print interface (filament used, filament weight, filament costs)
 
 ### Future
 * Improve performance of 3D preview of GCode (faster layer switching)
