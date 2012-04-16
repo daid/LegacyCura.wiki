@@ -3,8 +3,10 @@
 Cura is a project which aims to be an single software solution for 3D printing. While it is developed to be used with the Ultimaker 3D printer, it can be used with other RapRap based designs.
 
 ## Download
-#### Cura-RC1
-[Win32](https://github.com/downloads/daid/Cura/Cura_RC1.exe) (Warning: Cura print interface is not as stable as PrintRun)  
+#### Cura-RC2
+[Win32](https://github.com/downloads/daid/Cura/Cura_RC2.exe)  
+[OSX64](https://github.com/downloads/daid/Cura/osx64-Cura-RC2.tar.gz)  
+[Linux](https://github.com/downloads/daid/Cura/linux-Cura-RC2.tar.gz)  
 #### SkeinPyPy-Beta4
 [Win32](https://github.com/downloads/daid/Cura/win32-SkeinPyPy-NewUI-Beta4.zip)  
 [Linux] (https://github.com/downloads/daid/Cura/linux-SkeinPyPy-NewUI-Beta4.tar.gz)  
