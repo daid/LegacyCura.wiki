@@ -26,7 +26,7 @@ Cura is a project which aims to be an single software solution for 3D printing. 
 * Rotate/Flip 3D model for printing - (Done in Beta3)
 * First run configuration wizard - (Done in Beta3)
 
-### Next version (RC1)
+### Next version (RC2)
 * Improving the 3D preview so you can switch between model/GCode and even see model and GCode at the same time
 * Raft settings and raft enable/disable (For SF users, no, this won't effect support like in SF)
 * Cool minimal feedrate (so cool never makes your print crawl)
@@ -34,8 +34,6 @@ Cura is a project which aims to be an single software solution for 3D printing. 
 * Printing from within Cura
 * Support for using Slic3r as slicing backend (experimental)
 * Simple mode, just select a profile, a material type, a model, and hit "print". So "Everyone Can Print (TM)"
-
-### Ready in development version
 * Skin option
 * Thicker bottom layer option
 * Improved retraction (only retract when comb couldn't avoid holes)
@@ -43,6 +41,8 @@ Cura is a project which aims to be an single software solution for 3D printing. 
 * Various MacOS fixes (Thanks to PyroMani)
 * Option to save the used profile when slicing, so you know which settings where used with the slice
 * More statistics about print when using the Cura print interface (filament used, filament weight, filament costs)
+
+### Ready in development version
 
 ### Future
 * Improve performance of 3D preview of GCode (faster layer switching)
