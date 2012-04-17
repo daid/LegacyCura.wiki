@@ -1,6 +1,6 @@
 ## 101 things about Cura (but you might have never noticed)
 1. It warns you when you try to set the speed to high, not just by a max speed, but by a maximum amount of volume extrusion.
-2. The [XRay] feature allows you to spot holes and stray faces in the model
+2. The [[X Ray vision]] feature allows you to spot holes and stray faces in the model
 3. After slicing it shows red lines in the models where there are possible slicing errors
 4. "Simple mode" actually never changes some settings, and uses whatever was filled into normal mode. These settings include retraction, and machine center.
 5. You can configure the price of your filament in the preferences to get a cost estimate before printing.
@@ -24,7 +24,7 @@
 22. Cura only supports STL at the moment. While the slicers support a few more file formats, the common (99%) usage is STL. To minimize file problems, only STL files are supported. (AMF will be supported in the future for multi-color printing)
 23. Cura is bundled with PrintRun, because PrintRun is known to be stable and has a good feature set. The goal is to provide a complete package. Which has to contain a printing interface.
 24. The Cura printing interface was introduced in RC1, and contained a critical bug, where it could halt printing for a while when it was updating the 3D preview. This is fixed in RC2.
-25. The [Joris] setting requires a lot of proper configuration to get good water-tight cups. And it's recommended you use the Simple mode "Thin walled cup or vase" setting to use it.
+25. The [[Joris]] setting requires a lot of proper configuration to get good water-tight cups. And it's recommended you use the Simple mode "Thin walled cup or vase" setting to use it.
 26. Anti-aliasing 3D preview has been requested, but after investigation it was difficult to support it on all platforms.
 27. Many (if not all?) Cura features where suggested by Ultimaker community members.
 28. The thicker first layer (in the advanced tab), was suggested and initially thought to be unneeded by Daid. After testing he found out he was very wrong. And now the feature is enabled by default.
