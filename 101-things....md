@@ -10,7 +10,7 @@
 9. The print interface runs in a separate process, even if you manage to crash the main Cura interface, your print will continue.
 10. Cura adds a few extra comments lines in the final GCode, this makes post-processing easier. And possible for humans.
 11. The bottom layer speed does not only affect the first layer, but also the next few layers with a full infill. Full speed is achieved when reaching the first layer with a sparse infill.
-12. There are 260 settings in the "Craft" part of Skeinforge, even before Cura added a few more settings. Cura currently has 52 settings. Of which less then half are often adjusted.
+12. There are 260 settings in the "Craft" part of Skeinforge, even before Cura added a few more settings. Cura currently has 52 settings. Of which less then half are often adjusted. And most people only need to adjust 2 or 3.
 13. While Skeinforge is the default Slicing backend, it is possible to select Slic3r as backend. However, you need to add Slic3r yourself manually, and some settings will not work.
 14. You can save and share profiles with the "File->save profile" option. These are simple INI files, and are compatible with any version of Cura.
 14. You can save the used profile next to your GCode file, by enabling "save profile on slice" in the preferences.
