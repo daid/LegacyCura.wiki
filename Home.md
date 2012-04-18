@@ -47,12 +47,12 @@ Cura is a project which aims to be an single software solution for 3D printing. 
 ### Ready in development version
 * Toolbar button icons
 * Scale to fit machine button
+* Open in exporer button
 
 ### Future
 * Improve performance of 3D preview of GCode (faster layer switching)
 * Advanced project planner (details will follow)
 * Add support for [PrintrBot](http://printrbot.com/)
-* Open in exporer button
 
 # Running the development version
 See: [[Installing development version]]
