@@ -45,6 +45,8 @@ Cura is a project which aims to be an single software solution for 3D printing. 
 * More statistics about print when using the Cura print interface (filament used, filament weight, filament costs)
 
 ### Ready in development version
+* Toolbar button icons
+* Scale to fit machine button
 
 ### Future
 * Improve performance of 3D preview of GCode (faster layer switching)
