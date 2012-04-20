@@ -7,7 +7,7 @@ But if you want to run the development version, follow the following steps:
 
 * Download the latest stable release from: [downloads page](https://github.com/daid/Cura/downloads)
 * Download the full github repository from: [github zip download](https://github.com/daid/Cura/zipball/master)
-* Extract the stable release zip
+* Install the stable release zip
 * Remove the Cura folder from the release
 * Extract the development zip into the same folder you installed the stable version
 * Now you should have a new Cura folder, with the latest sources.
