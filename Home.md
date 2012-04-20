@@ -3,7 +3,7 @@
 Cura is a project which aims to be an single software solution for 3D printing. While it is developed to be used with the Ultimaker 3D printer, it can be used with other RapRap based designs.
 
 ## Download
-#### Cura-RC2 (Known bug: final step in FirstRunWizard is bugged, the 100mm extrusion does not work. Skip it)
+#### Cura-RC2 (Known bug: both machine check and 100mm extrusion are bugged in FirstRunWizard. Skip them)
 [Win32](https://github.com/downloads/daid/Cura/Cura_RC2.exe)  
 [OSX64](https://github.com/downloads/daid/Cura/osx64-Cura-RC2.tar.gz)  
 [Linux](https://github.com/downloads/daid/Cura/linux-Cura-RC2.tar.gz)  
