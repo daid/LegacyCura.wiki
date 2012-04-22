@@ -13,8 +13,16 @@ Cura is a project which aims to be an single software solution for 3D printing. 
 [OSX64 Experimental](https://github.com/downloads/daid/Cura/osx64-SkeinPyPy-NewUI-Beta4.tar.gz)  
 (Cura was formally known as SkeinPyPy)
 
+# Is Cura good?
+You do not have to take my word for it. Other people are liking it:
+* [I have no links to cura software, but I suggest you use it, once you have done a few prints, you will not look back. Good luck](http://forum.ultimaker.com/viewtopic.php?p=4210#p4210)
+* [Et bien merci pour les conseils, après avoir un peu galéré pour mettre Cura, c'est que du bonheur et ca marche nickel !](http://forum.ultimaker.com/viewtopic.php?p=4145#p4145)
+* [I think CURA is great and reliable every time](http://forum.ultimaker.com/viewtopic.php?p=3982#p3982)
+* [sliced with cura (standard parameters)= very good](http://forum.ultimaker.com/viewtopic.php?p=3968#p3968)
+* [I fixed this by switching to Cura and have Cura update the ultimaker to Marlin. Works perfectly now](http://forum.ultimaker.com/viewtopic.php?p=3873#p3873)
+
 # Status - How is Cura progressing.
-### Current release (Beta4)
+### Current release (RC2)
 * [[Faster slicing with PyPy|Speed comparison]] - (Done in Alpha1)
 * [[Easy to use|Ease of use and the math behind Cura]] UI based on wxWidgets - (Done in Beta2)
 * 3D model preview with OpenGL - (Done in Beta2)
@@ -27,8 +35,6 @@ Cura is a project which aims to be an single software solution for 3D printing. 
 * Pure Python firmware update - (Done in Beta3)
 * Rotate/Flip 3D model for printing - (Done in Beta3)
 * First run configuration wizard - (Done in Beta3)
-
-### Next version (RC2)
 * Improving the 3D preview so you can switch between model/GCode and even see model and GCode at the same time
 * Raft settings and raft enable/disable (For SF users, no, this won't effect support like in SF)
 * Cool minimal feedrate (so cool never makes your print crawl)
@@ -43,6 +49,9 @@ Cura is a project which aims to be an single software solution for 3D printing. 
 * Various MacOS fixes (Thanks to PyroMani)
 * Option to save the used profile when slicing, so you know which settings where used with the slice
 * More statistics about print when using the Cura print interface (filament used, filament weight, filament costs)
+
+### Known bugs
+* First run wizard does not work correctly. Controlling the Ultimaker fails.
 
 ### Ready in development version
 * Toolbar button icons
