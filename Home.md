@@ -62,6 +62,7 @@ You do not have to take my word for it. Other people are liking it:
 * Improve performance of 3D preview of GCode (faster layer switching)
 * Advanced project planner (details will follow)
 * Add support for [PrintrBot](http://printrbot.com/)
+* Multiple extruder support
 
 # Running the development version
 See: [[Installing development version]]
