@@ -20,6 +20,7 @@ You do not have to take my word for it. Other people are liking it:
 * [I think CURA is great and reliable every time](http://forum.ultimaker.com/viewtopic.php?p=3982#p3982)
 * [sliced with cura (standard parameters)= very good](http://forum.ultimaker.com/viewtopic.php?p=3968#p3968)
 * [I fixed this by switching to Cura and have Cura update the ultimaker to Marlin. Works perfectly now](http://forum.ultimaker.com/viewtopic.php?p=3873#p3873)
+* In fact I've used nothing but Cura and haven't even touched Netfabb or RepG, I cant see any reason to. (received in email)
 
 # Status - How is Cura progressing.
 ### Current release (RC2)
