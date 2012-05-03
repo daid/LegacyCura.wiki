@@ -58,10 +58,12 @@ You do not have to take my word for it. Other people are liking it:
 * Toolbar button icons
 * Scale to fit machine button
 * Open in exporer button
+* Multi-extruder slicing
+* GCode syntax highlight in start/end gcode editor
+* [[Advanced project planner]]
 
 ### Future
 * Improve performance of 3D preview of GCode (faster layer switching)
-* Advanced project planner (details will follow)
 * Add support for [PrintrBot](http://printrbot.com/)
 * Multiple extruder support
 
