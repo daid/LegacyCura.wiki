@@ -41,7 +41,6 @@ You do not have to take my word for it. Other people are liking it:
 * Cool minimal feedrate (so cool never makes your print crawl)
 * Show errors from slicing in 3D model (identify faulty edges)
 * Printing from within Cura
-* Support for using Slic3r as slicing backend (experimental)
 * Simple mode, just select a profile, a material type, a model, and hit "print". So "Everyone Can Print (TM)"
 * Skin option
 * Thicker bottom layer option
@@ -52,7 +51,8 @@ You do not have to take my word for it. Other people are liking it:
 * More statistics about print when using the Cura print interface (filament used, filament weight, filament costs)
 
 ### Known bugs
-* First run wizard does not work correctly. Controlling the Ultimaker fails.
+* RC2: First run wizard does not work correctly. Controlling the Ultimaker fails.
+* RC2: First layer does not contain enough support material if support is enabled.
 
 ### Ready in development version
 * Toolbar button icons
@@ -60,12 +60,12 @@ You do not have to take my word for it. Other people are liking it:
 * Open in exporer button
 * Multi-extruder slicing
 * GCode syntax highlight in start/end gcode editor
-* [[Advanced project planner]]
+* [[Project planner]]
+* Improved performance of 3D preview of GCode (faster layer switching)
 
 ### Future
-* Improve performance of 3D preview of GCode (faster layer switching)
 * Add support for [PrintrBot](http://printrbot.com/)
-* Multiple extruder support
+* Slic3r backend support
 
 # Running the development version
 See: [[Installing development version]]
