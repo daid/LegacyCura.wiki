@@ -1,4 +1,4 @@
-![Cura main window](https://github.com/daid/Cura/raw/gh-pages/Screenshot-SkeinPyPy-3.png)
+![Cura main window](https://github.com/daid/Cura/raw/gh-pages/Screenshot-Main.png)
 # About - What is Cura?
 Cura is a project which aims to be an single software solution for 3D printing. While it is developed to be used with the Ultimaker 3D printer, it can be used with other RapRap based designs.
 
