@@ -5,7 +5,7 @@ Cura is a project which aims to be an single software solution for 3D printing. 
 ## Download
 #### Cura-RC3
 [Win32](https://github.com/downloads/daid/Cura/Cura_RC3.exe)  
-[OSX64](https://github.com/downloads/daid/Cura/osx64-Cura-RC3.tar.gz)  
+[OSX64](https://github.com/downloads/daid/Cura/osx64-Cura-RC3.tar.gz) [[MacOS installation issues]]  
 [Linux](https://github.com/downloads/daid/Cura/linux-Cura-RC3.tar.gz)  
 #### Older versions
 https://github.com/daid/Cura/downloads 
