@@ -20,7 +20,7 @@ You do not have to take my word for it. Other people are liking it:
 * In fact I've used nothing but Cura and haven't even touched Netfabb or RepG, I cant see any reason to. (received in email)
 
 # Status - How is Cura progressing.
-### Current release (RC2)
+### Current release (RC4)
 * [[Faster slicing with PyPy|Speed comparison]] - (Done in Alpha1)
 * [[Easy to use|Ease of use and the math behind Cura]] UI based on wxWidgets - (Done in Beta2)
 * 3D model preview with OpenGL - (Done in Beta2)
@@ -43,7 +43,6 @@ You do not have to take my word for it. Other people are liking it:
 * Thicker bottom layer option
 * Improved retraction (only retract when comb couldn't avoid holes)
 * More rotate options (swap XZ, YZ)
-* Various MacOS fixes (Thanks to PyroMani)
 * Option to save the used profile when slicing, so you know which settings where used with the slice
 * More statistics about print when using the Cura print interface (filament used, filament weight, filament costs)
 * Toolbar button icons
