@@ -46,12 +46,6 @@ You do not have to take my word for it. Other people are liking it:
 * Various MacOS fixes (Thanks to PyroMani)
 * Option to save the used profile when slicing, so you know which settings where used with the slice
 * More statistics about print when using the Cura print interface (filament used, filament weight, filament costs)
-
-### Known bugs
-* RC2: First run wizard does not work correctly. Controlling the Ultimaker fails.
-* RC2: First layer does not contain enough support material if support is enabled.
-
-### Ready in development version
 * Toolbar button icons
 * Scale to fit machine button
 * Open in exporer button
@@ -59,6 +53,14 @@ You do not have to take my word for it. Other people are liking it:
 * GCode syntax highlight in start/end gcode editor
 * [[Project planner]]
 * Improved performance of 3D preview of GCode (faster layer switching)
+
+### Known bugs
+* RC2: First run wizard does not work correctly. Controlling the Ultimaker fails.
+* RC2: First layer does not contain enough support material if support is enabled.
+* RC3: Crashes on first slice if you never touched the start/end GCode.
+
+### Ready in development version
+* Cut up a "plate" STL file into multiple parts for the project planner.
 
 ### Future
 * Add support for [PrintrBot](http://printrbot.com/)
