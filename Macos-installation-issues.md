@@ -1,6 +1,8 @@
 Cura is a bit difficult to run native on MacOS at the moment. It is possible, however, it requires that you do some manual installation actions on the command line. As the MacOS version usually contains some MacOS specific bugs some people have more luck with running the Windows version in parallels or a virtual machine.
 
-Basic instructions to get Cura to work for MacOS are:
+Simon made some more detailed instructions at: http://www.extrudable.me/2012/06/30/cura_on_mac_os_x/
+
+However the basic instructions to get Cura to work for MacOS are:
 Open the command line.  
 Install PyOpenGL: `sudo easy_install2.7 PyOpenGL`  
 Install PySerial: `sudo easy_install2.7 pyserial`  
