@@ -14,3 +14,7 @@ Bugs will always be tagged as such and will be closed when;
 * A fix is posted
 * More information is required (too vague, system information, etc)
 * Current maintainers were unable to replicate bug. 
+
+Some general things to keep in mind:
+* If there are multiple problems, create multiple issues.
+* Be specific in your issues; What is the problem, what version did you use, what OS did you use, why do you think this is a problem?
