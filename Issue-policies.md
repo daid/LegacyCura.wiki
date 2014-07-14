@@ -1,6 +1,6 @@
-We distinguis between three different kind of issues;
+We distinguish between three different kind of issues;
 ### Request for information
-These are questions where information is requested on the (usage) of Cura. These issues will be closed when an answer is posted. If the answer is not statsifactory; it can be opened again and more details can be provided.
+These are questions where information is requested on the (usage) of Cura. These issues will be closed when an answer is posted. If the answer is not satisfactory; it can be opened again and more details can be provided.
 
 ### Feature requests
 Feature requests will always be tagged as such and will be closed when;
