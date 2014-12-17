@@ -17,3 +17,5 @@ So, in practice the following restrictions are in place:
 
 With every option the following always must happen:
 * You need to supply the license file with your application, and may not misrepresent the parts from Cura as your own work.
+
+Cura or parts of Cura are only supplied with the AGPL license. There is no dual-licensing happening, and no commercial license option available.
