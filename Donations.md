@@ -14,8 +14,8 @@ If you still want to donate for the development of Cura you can do so in the fol
 You can also mail cookies and other various consumables to:
 ```
 David Braam
-Burgemeester R. vd Venlaan 11
-4191PL Geldermalsen
+Watermolenweg 2
+4191PN Geldermalsen
 The Netherlands
 ```
 Which will arrive at our office and we will gladly consume it with our fellow co-workers.
